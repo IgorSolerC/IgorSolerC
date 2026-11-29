@@ -1,4 +1,4 @@
-### Olá, sou Igor Soler Cavalcanti! 👋
+### Hi, i'm Igor Soler Cavalcanti! 👋
 
 <a href="https://www.linkedin.com/in/igorsolerc/">
   <img align="left" alt="LinkedIn de Igor Soler" width="22px" src="assets/linkedin.svg" />
